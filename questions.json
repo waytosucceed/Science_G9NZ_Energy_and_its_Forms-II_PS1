@@ -1,0 +1,90 @@
+{
+  "heading": "G9NZ_Energy and its Forms-II",
+  "topics": [
+    {
+      "heading": "Energy and its Forms-II",
+      "questions": [
+        {
+          "questionNo": 1,
+          "section": "short",
+          "marks": 3,
+          "question": [" Describe the difference between a thermal conductor and a thermal insulator. Include at least two examples of each in your answer.   (3 marks)<br> "],
+          "text_area": "",
+          "answer": ["<b>Thermal conductor:</b><br>A thermal conductor is a material that allows heat to pass through it easily, so it becomes heated evenly. <br>Metals such as copper and aluminium are good thermal conductors and are often used in cooking utensils. <br><br><b>Thermal Insulator:</b><br>A thermal insulator is a material that slows down the transfer of heat, so it does not become heated evenly. <br>Materials such as wood and plastic are good thermal insulators and are commonly used for handles of pots and pans to reduce heat transfer. "]
+        },
+        {
+          "questionNo": 2,
+          "section": "short",
+          "marks": 3,
+          "question": ["Hot foods are often wrapped in layers of newspaper or foil to keep them warm for longer. Explain why this helps to reduce heat loss. (2 marks)"],
+          "text_area": "",
+          "answer": ["Newspapers help keep hot food warm because it traps layers of air around the food. Air is a poor conductor of heat, so it slows down the transfer of heat to the surroundings. This reduces heat loss and helps the food stay warm for longer."]
+        },
+        {
+          "questionNo": 3,
+          "section": "short",
+          "marks": 3,
+          "question": ["Three cars of the same model, one red, one white, and one black, have been parked in direct sunlight for three hours on a hot day.<br>(a) Which car would likely feel the coolest inside?<br>(b) Explain why this car would stay cooler than the others."],
+          "text_area": "",
+          "answer": ["(a) The white car would likely feel the coolest inside.<br><br>(b) White surfaces reflect most of the sunlight and absorb less heat energy, while darker colours such as black absorb more heat. This means the white car stays cooler than the red or black car."]
+        },
+        {
+          "questionNo": 4,
+          "section": "short",
+          "marks": 3,
+          "question": ["Describe how heat from the Sun is able to reach Earth even though space is mostly empty. (2 marks)"],
+          "text_area": "",
+          "answer": ["Heat from the Sun reaches Earth through radiation. Radiation transfers heat in the form of electromagnetic waves, which can travel through a vacuum. Since space behaves like a vacuum and has very few particles, conduction and convection cannot take place there."]
+        },
+        {
+          "questionNo": 5,
+          "section": "short",
+          "marks": 3,
+           "question": ["Why are light coloured clothes preferred during summer? (2 marks)"],
+          "text_area": "",
+          "answer": ["Light coloured clothes are preferred during summer because they reflect most of the Sun’s heat and light instead of absorbing it. Since less heat is absorbed, the clothes do not become very hot and help keep the body cooler and more comfortable in warm weather."]
+        },
+        {
+          "questionNo": 6,
+          "section": "short",
+          "marks": 3,
+          "question": ["Define thermal energy in your own words and explain how particles related to it. (2 marks)"],
+          "text_area": "",
+          "answer": ["Thermal energy is the internal energy an object has because of the movement of its particles. The faster the particles move, the more thermal energy the object has. When the particles slow down, the thermal energy decreases."]
+        },
+        {
+          "questionNo": 7,
+          "section": "short",
+          "marks": 3,
+          "question": ["Define stored energy and active energy. Write the form of energy associated with each. (3 marks)"],
+          "text_area": "",
+          "answer": ["<b>Stored energy:</b> Stored energy is the energy kept in an object or substance for later use.<br><b>Forms of stored energy:<br>Gravitational potential energy <br>Chemical potential energy <br>Elastic potential energy<br>Nuclear energy<br>Magnetic energy<br><br><b>Active energy:</b> Active energy is energy that is being used to do work or produce change.<br>Forms of active energy: <br>Kinetic energy<br>Electrical energy <br>Light energy <br>Sound energy <br>Thermal energy."]
+        },
+        {
+          "questionNo": 8,
+          "section": "long",
+          "marks": 5,
+          "question": ["Explain how food is cooked in a Hāngī and link your answer to conduction, convection, and radiation. (5 marks)"],
+           "text_area": "",
+          "answer": ["A Hāngī is a traditional Māori cooking method used in New Zealand where food is cooked underground using heated stones. <br>To prepare a Hāngī, a deep pit is first dug into the ground. Large stones are placed inside the pit and heated over a fire until they become extremely hot. <br>Once the stones are ready, baskets filled with vegetables, meat, and other food are placed on top of them. The food is then covered with wet cloths and soil to trap the heat inside. <br>Now all three methods of heat transfer begin working together.<br>1. The hot stones transfer heat directly to the baskets and food through conduction. Because the food is in direct contact with the hot surfaces, it slowly begins to cook. <br>2. As the temperature inside the pit increases, the moisture from the wet clothes and food turns into steam. This hot steam moves around the pit and spreads heat evenly through convection, helping the food become soft and fully cooked from all sides. <br>3. At the same time, the hot stones also give off heat in the form of radiation, warming the surrounding area even without direct contact.<br><br>So, the Māori cooking method Hāngī beautifully demonstrates conduction, convection, and radiation all at the same time."]
+        },
+        {
+          "questionNo": 9,
+          "section": "long",
+          "marks": 5,
+          "question": ["What is energy? Explain any five forms of energy with examples from daily life. (5 marks)"],
+           "text_area": "",
+          "answer": ["Energy: Energy is the capacity or ability to do work. It refers to the ability to move an object (of a given mass) by applying a force or to cause any kind of change.  <br>It is not found in just one form; it exists in many different forms.<br>Forms of Energy:<br><b>1. Kinetic energy: </b>Kinetic energy is the energy possessed by an object due to its motion. <br>Example: A moving bicycle or a rolling ball. <br><b>2. Potential energy: </b>Potential energy is the energy stored in an object due to its position or condition. <br>Example: A book on a shelf or water stored in a dam. <br><b>3. Light energy: </b>The energy produced by luminous sources, which helps us to see and supports us in our everyday life, is called “Light Energy”. <br>Example: Light from a bulb or the Sun. <br><b>4. Sound energy:  </b>The energy produced due to the vibration of objects, which we can hear and which helps us in everyday applications like SONAR and ultrasound, is called “Sound Energy”. <br>Example: Music from a speaker, ringing bell, or talking voice. <br><b>5. Electrical energy: </b>Electrical energy is the energy carried by moving electrically charged particles and is associated with electric current. <br>Example: Running a fan, TV, or charging a phone."]
+        },
+        {
+          "questionNo": 10,
+          "section": "long",
+          "marks": 5,
+          "question": ["Write the correct form of energy for each description: (5 marks)<br>(a) Energy stored in an object because of its position or height above the ground.<br>(b) The internal energy caused by the movement of particles inside a hot object.<br>(c) Energy stored in the chemical composition of substances such as food, petrol, and batteries.<br>(d) Energy an object has due to its movement.<br>(e) Energy produced by moving electrically charged particles through wires.<br>(f) A form of energy that enables us to see objects.<br>(g) Energy stored in stretched or compressed objects such as springs or rubber bands.<br>(h) Energy produced by vibrating objects and carried in waves.<br>(i) Energy stored within the nucleus of an atom."],
+           "text_area": "",
+          "answer": ["(a) Gravitational potential energy<br>(b) Thermal energy / Heat energy<br>(c) Chemical potential energy<br>(d) Kinetic energy<br>(e) Electrical energy<br>(f) Light energy<br>(g) Elastic potential energy<br>(h) Sound energy<br>(i) Nuclear energy"]
+        }
+      ]
+    }
+  ]
+}
